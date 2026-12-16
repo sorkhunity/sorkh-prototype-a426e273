@@ -17,18 +17,15 @@ export default function App() {
   const [selectedCourseId, setSelectedCourseId] = useState<string | null>(null);
   const [currentUser, setCurrentUser] = useState<any>(null);
   const [isAuthOpen, setIsAuthOpen] = useState<boolean>(false);
+  const [authInitialTab, setAuthInitialTab] = useState<'login' | 'register' | 'admin' | 'profile'>('login');
   const [isAdminOpen, setIsAdminOpen] = useState<boolean>(false);
-  const [isProfileOpen, setIsProfileOpen] = useState<boolean>(false);
   const [loadingUser, setLoadingUser] = useState<boolean>(true);
-  const [needsProfileModal, setNeedsProfileModal] = useState<boolean>(false);
-  const [profileSpecialty, setProfileSpecialty] = useState<string>('');
-  const [profileSaving, setProfileSaving] = useState<boolean>(false);
-  const [profileError, setProfileError] = useState<string>('');
 
   // Parse hash route
   useEffect(() => {
     const handleHashChange = () => {
-      const hash = window.location.hash.replace('#', '') || 'home';
+      const rawHash = window.location.hash.replace(/^#\/?/, '').trim();
+      const hash = rawHash || 'home';
       if (hash.startsWith('courses/')) {
         const courseId = hash.split('/')[1];
         setSelectedCourseId(courseId);
