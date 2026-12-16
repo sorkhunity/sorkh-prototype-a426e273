@@ -233,24 +233,3 @@ export const SEED_AI_PROMPTS: AiPromptRecord[] = [
     createdAt: '۱۴۰۳/۰۸/۱۷'
   }
 ];
-
-export const SEED_PROJECTS: Project[] = [
-  {
-    id: 'p1',
-    studentName: 'علی رضوی',
-    courseTitle: 'مبانی طراحی کاراکتر دو‌بعدی با ایلاستریتور',
-    imageUrl: '/__l5e/assets-v1/459d47c5-f16d-4fab-a010-5ab0d6e5f8eb/prototype-education.jpg',
-    status: 'approved',
-    feedback: 'خطوط بسیار تمیز و تناسبات عالی است. آفرین!',
-    submittedAt: '۱۴۰۳/۰۸/۱۵'
-  },
-  {
-    id: 'p2',
-    studentName: 'مینا کریمی',
-    courseTitle: 'تولید کاراکتر بازی با هوش مصنوعی و Midjourney',
-    imageUrl: '/__l5e/assets-v1/459d47c5-f16d-4fab-a010-5ab0d6e5f8eb/prototype-education.jpg',
-    status: 'pending',
-    feedback: 'در حال بررسی توسط استاد...',
-    submittedAt: '۱۴۰۳/۰۸/۱۹'
-  }
-];
